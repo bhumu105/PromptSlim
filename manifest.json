@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "PromptSlim",
+  "version": "1.0.0",
+  "description": "Compress prompts on Claude.ai. Cut token usage, reduce cost.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://claude.ai/*"],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": [
+        "src/compressor.js",
+        "src/tokenizer.js",
+        "src/stats.js",
+        "src/ui.js",
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

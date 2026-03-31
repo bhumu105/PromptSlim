@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup/popup.css">
+</head>
+<body>
+  <div class="ps-header">
+    <span class="ps-header__icon">&#9889;</span>
+    <span class="ps-header__title">PromptSlim</span>
+  </div>
+
+  <div class="ps-stats">
+    <div class="ps-stat-block">
+      <div class="ps-stat-block__label">Today</div>
+      <div class="ps-stat-row">
+        <span class="ps-stat-row__value" id="today-prompts">0</span>
+        <span class="ps-stat-row__desc">prompts sent</span>
+      </div>
+      <div class="ps-stat-row">
+        <span class="ps-stat-row__value" id="today-tokens">0</span>
+        <span class="ps-stat-row__desc">tokens saved</span>
+      </div>
+      <div class="ps-stat-row">
+        <span class="ps-stat-row__value" id="today-cost">$0.000000</span>
+        <span class="ps-stat-row__desc">money saved</span>
+      </div>
+    </div>
+
+    <div class="ps-stat-block">
+      <div class="ps-stat-block__label">All Time</div>
+      <div class="ps-stat-row">
+        <span class="ps-stat-row__value" id="all-prompts">0</span>
+        <span class="ps-stat-row__desc">prompts sent</span>
+      </div>
+      <div class="ps-stat-row">
+        <span class="ps-stat-row__value" id="all-tokens">0</span>
+        <span class="ps-stat-row__desc">tokens saved</span>
+      </div>
+      <div class="ps-stat-row">
+        <span class="ps-stat-row__value" id="all-cost">$0.000000</span>
+        <span class="ps-stat-row__desc">money saved</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="ps-footer">
+    <button class="ps-clear-btn" id="clear-btn">Clear Stats</button>
+  </div>
+
+  <script src="popup/popup.js"></script>
+</body>
+</html>
